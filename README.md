@@ -2,7 +2,7 @@
 
 <p align="center">
   🇹🇷 Yazılım geliştirici • C#, Java ve Spring Boot ile backend, gerçek zamanlı uygulamalar ve konteyner tabanlı çözümler geliştiriyorum.<br/>
-  🇬🇧 Software developer • I build backend services, real-time apps and containerized solutions with C#, Java and Spring Boot.
+  🇬🇧 Software developer • I build backend services, real-time apps and containerized solutions with C#, Java and Spring Boot. 
 </p>
 
 ---
